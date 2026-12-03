@@ -1,5 +1,16 @@
 window.HUB_NEWSLETTERS = [
   {
+    "title": "Collaborate to Innovate",
+    "date": "2026-12-03",
+    "summary": "Registration for the hands-on AI Toolkit workshops in Hamilton, Brantford and Niagara Region this January and the December drop-in on assessing job fit, plus reflections on belonging and new pathways to employment from ODEN's Rethinking Disability Conference.",
+    "page": "newsletter-2026-12.html",
+    "file": "assets/newsletters/2026-12-december.pdf",
+    "author": {
+      "name": "Kevin Westwood",
+      "photo": "assets/people/kevin-westwood.jpg"
+    }
+  },
+  {
     "title": "Tools for Your Toolkit",
     "date": "2026-10-21",
     "summary": "Registration for Breaking Barriers: Supporting Justice-Involved Job Seekers in November and The AI Toolbox lunch and learn, plus a tour of The Hub's refreshed website and occupational therapy assessments.",

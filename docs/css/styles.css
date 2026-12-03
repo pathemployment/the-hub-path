@@ -192,7 +192,11 @@ body.a11y-reduce-motion .live-banner__dot { animation: none; }
   gap: 1rem;
 }
 .nav__brand { display: flex; align-items: center; gap: .75rem; }
-.nav__brand img { height: 56px; width: auto; }
+/* Header uses logo-wordmark.png - the full logo with its tagline cropped off.
+   The brand guide sets a 120px minimum width, below which the tagline stops
+   being legible, and the full logo at this height came out at only 107px. The
+   tagline still appears as real text in the footer. */
+.nav__brand img { height: 60px; width: auto; }
 .nav__brand-text {
   display: none;
   font-weight: 700;
@@ -2324,3 +2328,8 @@ body.newsletter-page { background: #faf8f3; }
   border-color: #fff;
   color: #fff;
 }
+
+/* Newsletter inline photo (e.g. conference panel) */
+.newsletter-figure { margin: 1.75rem auto; max-width: 420px; text-align: center; }
+.newsletter-figure img { width: 100%; height: auto; border-radius: 10px; display: block; }
+.newsletter-figure figcaption { margin-top: .5rem; font-size: .875rem; color: var(--text-muted); font-style: italic; }

@@ -156,5 +156,55 @@ window.HUB_EVENTS = [
     "image": "",
     "registerUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=kebrX7LJjk6wisW1-8MqeCFyi02j-9hFkNgPfhSkjGRUODBYTTQ3UE1VR1NYTzQwTlJVTUNHQjZJVy4u&route=shorturl",
     "host": "The Hub @PATH"
+  },
+  {
+    "title": "Innovation at the Front Line: AI Toolkit Workshop",
+    "date": "2027-01-13",
+    "time": "9:00 AM",
+    "location": "Hamilton - 12 James Street North",
+    "description": "Hands-on, half-day workshop for employment services professionals to collaborate, experiment with AI and build practical resources for more inclusive, responsive and personalized service delivery. All experience levels welcome. Light refreshments provided. Elective PD, not a funder requirement; space is limited, so get manager approval before registering.",
+    "image": "",
+    "registerUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=kebrX7LJjk6wisW1-8MqeCFyi02j-9hFkNgPfhSkjGRUNEhSN1EyTDYxRzBKNlVQVUtGODhKSDkzQi4u&route=shorturl",
+    "host": "Shannon McCracken"
+  },
+  {
+    "title": "Innovation at the Front Line: AI Toolkit Workshop",
+    "date": "2027-01-22",
+    "time": "9:00 AM",
+    "location": "Brantford - 24 Darling Street",
+    "description": "Hands-on, half-day workshop for employment services professionals to collaborate, experiment with AI and build practical resources for more inclusive, responsive and personalized service delivery. All experience levels welcome. Light refreshments provided. Elective PD, not a funder requirement; space is limited, so get manager approval before registering.",
+    "image": "",
+    "registerUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=kebrX7LJjk6wisW1-8MqeCFyi02j-9hFkNgPfhSkjGRUNEhSN1EyTDYxRzBKNlVQVUtGODhKSDkzQi4u&route=shorturl",
+    "host": "Shannon McCracken"
+  },
+  {
+    "title": "Innovation at the Front Line: AI Toolkit Workshop",
+    "date": "2027-01-26",
+    "time": "9:00 AM",
+    "location": "Hamilton - 225 King William Street",
+    "description": "Hands-on, half-day workshop for employment services professionals to collaborate, experiment with AI and build practical resources for more inclusive, responsive and personalized service delivery. All experience levels welcome. Light refreshments provided. Elective PD, not a funder requirement; space is limited, so get manager approval before registering.",
+    "image": "",
+    "registerUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=kebrX7LJjk6wisW1-8MqeCFyi02j-9hFkNgPfhSkjGRUNEhSN1EyTDYxRzBKNlVQVUtGODhKSDkzQi4u&route=shorturl",
+    "host": "Shannon McCracken"
+  },
+  {
+    "title": "Innovation at the Front Line: AI Toolkit Workshop",
+    "date": "2027-01-27",
+    "time": "9:00 AM",
+    "location": "Niagara Region - 92 Charlotte Street, Port Colborne",
+    "description": "Hands-on, half-day workshop for employment services professionals to collaborate, experiment with AI and build practical resources for more inclusive, responsive and personalized service delivery. All experience levels welcome. Light refreshments provided. Elective PD, not a funder requirement; space is limited, so get manager approval before registering.",
+    "image": "",
+    "registerUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=kebrX7LJjk6wisW1-8MqeCFyi02j-9hFkNgPfhSkjGRUNEhSN1EyTDYxRzBKNlVQVUtGODhKSDkzQi4u&route=shorturl",
+    "host": "Shannon McCracken"
+  },
+  {
+    "title": "December Drop-In Session: Assessing Job Fit",
+    "date": "2026-12-15",
+    "time": "1:30 PM",
+    "location": "Virtual (Zoom)",
+    "description": "An informal, collaborative drop-in for employment professionals to share ideas, explore practical activities, and discuss strategies for helping job seekers identify opportunities that align with their skills, interests, strengths, and support needs. Bring your questions, challenges, and best practices!",
+    "image": "",
+    "registerUrl": "https://ca01web.zoom.us/j/63026967694?pwd=8GiIKLFYRebeKxYE5Hae22wb71Eg2u.1",
+    "host": "Mateja Mihelčič"
   }
 ];
